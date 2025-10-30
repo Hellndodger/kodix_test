@@ -1,0 +1,27 @@
+/*
+ * index.css
+ *
+ * Global styles and small utility classes used across the frontend.
+ * This file intentionally keeps only minimal overrides (e.g. hiding scrollbars)
+ * — visual styling is primarily handled by Tailwind utility classes.
+ */
+@import "tailwindcss";
+
+/* universal scrollbar hide */
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
